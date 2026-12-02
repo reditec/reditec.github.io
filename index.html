@@ -105,6 +105,17 @@
     a { color: var(--accent); }
     .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
 
+    /* announcement bar */
+    .announce {
+      display: block; padding: 10px 16px; text-align: center; text-decoration: none;
+      background: #4752C4; color: #FFFFFF; font-size: 15px; font-weight: 600; line-height: 1.4;
+      transition: background .15s ease;
+    }
+    .announce:hover, .announce:focus-visible { background: #3C45A5; }
+    .announce:focus-visible { outline: 3px solid #FFFFFF; outline-offset: -3px; }
+    .announce .arrow { display: inline-block; margin-left: 6px; transition: transform .15s ease; }
+    .announce:hover .arrow { transform: translateX(3px); }
+
     /* hero */
     .hero {
       background: linear-gradient(135deg, var(--accent-2), #1F78D1 70%);
@@ -228,6 +239,7 @@
   </style>
 </head>
 <body>
+  <a class="announce" href="https://discord.gg/ZqNwd5D9bA" target="_blank" rel="noopener">Join the SparkIV community on Discord<span class="arrow" aria-hidden="true">&rarr;</span></a>
   <header class="hero">
     <div class="wrap">
       <img src="assets/img/sparkiv-icon.svg" alt="SparkIV logo" />
