@@ -41,9 +41,9 @@
     "applicationCategory": "UtilitiesApplication",
     "applicationSubCategory": "Game modding tool",
     "operatingSystem": "Windows 10, Windows 11 (x64)",
-    "softwareVersion": "0.9.0-alpha.10",
+    "softwareVersion": "0.9.0-alpha.11",
     "datePublished": "2026-12-04",
-    "downloadUrl": "https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.10",
+    "downloadUrl": "https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.11",
     "releaseNotes": "https://github.com/reditec/SparkIV/blob/master/CHANGELOG.md",
     "license": "https://www.gnu.org/licenses/gpl-3.0.html",
     "isAccessibleForFree": true,
@@ -244,7 +244,7 @@
     <div class="wrap">
       <img src="assets/img/sparkiv-icon.svg" alt="SparkIV logo" />
       <div class="text">
-        <span class="badge">0.9.0 Alpha 10 · free and open source</span>
+        <span class="badge">0.9.0 Alpha 11 · free and open source</span>
         <h1>SparkIV<span class="h1-sub">File viewer and editor for GTA IV, RDR2 and GTA VI</span></h1>
         <p>Look inside the game files of Rockstar's RAGE games. Browse their archives, view textures, models, cutscenes and audio, and mod Grand Theft Auto IV safely.</p>
         <ul class="games-line" aria-label="Supported games">
@@ -253,7 +253,7 @@
           <li>GTA VI <span>· Xbox Series · PS5 · experimental</span></li>
         </ul>
         <div class="buttons">
-          <a class="btn btn-primary" href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.10" target="_blank" rel="noopener">Download</a>
+          <a class="btn btn-primary" href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.11" target="_blank" rel="noopener">Download</a>
           <a class="btn btn-ghost" href="https://github.com/reditec/SparkIV" target="_blank" rel="noopener">Source on GitHub</a>
           <a class="btn btn-ghost" href="https://discord.gg/ZqNwd5D9bA" target="_blank" rel="noopener">Join the SparkIV community on Discord</a>
         </div>
@@ -365,8 +365,13 @@
 
     <section id="whats-new">
       <div class="wrap">
-        <h2>What's new in 0.9.0 Alpha 10</h2>
-        <p class="lead">Released on December 4, 2026. GTA VI support is highly experimental and none of its features are finished. This version makes the script decompiler more reliable and its output shorter, plays the game's music better and names many more files.</p>
+        <h2>What's new in 0.9.0 Alpha 11</h2>
+        <p class="lead">Released on December 4, 2026. GTA VI support is highly experimental and none of its features are finished. This version names almost every GTA VI audio bank.</p>
+        <ul class="plain">
+          <li>1,818 more GTA VI audio banks have their names, among them all 254 banks of the mission music; of the 6,705 banks, 7 are still unnamed. The game stores these names encrypted.</li>
+          <li>651 more GTA VI language files have their names.</li>
+        </ul>
+        <h3 style="margin: 28px 0 8px; font-size: 18px;">Alpha 10</h3>
         <ul class="plain">
           <li>GTA VI script decompiler: several wrong outputs fixed (values read before an assignment, nested switches, misplaced brackets), and shorter code with loops, early returns and types instead of gotos and temporaries.</li>
           <li>GTA VI natives checked in the running game: the clock, wanted level and entity position natives are confirmed, and one more native has its name.</li>
@@ -374,17 +379,7 @@
           <li>More GTA VI names: about 180 audio banks, 3,460 sound tracks and 112 files (scripts, script layouts, waypoint recordings and animation scenes).</li>
           <li>An error nothing caught no longer closes SparkIV: it shows in the window and goes to a log file.</li>
         </ul>
-        <h3 style="margin: 28px 0 8px; font-size: 18px;">Alpha 9</h3>
-        <ul class="plain">
-          <li>GTA VI on PlayStation 5: choose the folder with <span class="ext">eboot.bin</span> (a decrypted dump). The PS5 and Xbox versions support the same features.</li>
-          <li>GTA VI's 3D models open in the model viewer, with their textures, every level of detail, see-through decals and glass, and vehicles with their wheels (a button hides them); export as Wavefront OBJ or SMD.</li>
-          <li>New: a script decompiler for GTA VI, with a disassembly, the natives each script calls and 261 native names.</li>
-          <li>New: a viewer for GTA VI's audio config files (<span class="ext">.rel</span>): every object with its fields, the objects it refers to and those that use it.</li>
-          <li>More GTA VI audio plays: XMA2 and MP3 streams, such as the vehicle engines, decoded by SparkIV's own C# ports of FFmpeg's decoders.</li>
-          <li>About a million GTA VI file names ship with SparkIV, found by reditec and PB07 and partly based on the GTA6-StringsDatabase by the OpenVI-CE team (with permission).</li>
-          <li>Red Dead Redemption 2: the script archives open, and the sounds in audio banks play and export.</li>
-        </ul>
-        <p>All versions: <a href="https://github.com/reditec/SparkIV/blob/master/CHANGELOG.md" target="_blank" rel="noopener">changelog</a> · <a href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.10" target="_blank" rel="noopener">release on GitHub</a></p>
+        <p>All versions: <a href="https://github.com/reditec/SparkIV/blob/master/CHANGELOG.md" target="_blank" rel="noopener">changelog</a> · <a href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.11" target="_blank" rel="noopener">release on GitHub</a></p>
       </div>
     </section>
 
