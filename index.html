@@ -41,9 +41,9 @@
     "applicationCategory": "UtilitiesApplication",
     "applicationSubCategory": "Game modding tool",
     "operatingSystem": "Windows 10, Windows 11 (x64)",
-    "softwareVersion": "0.9.0-alpha.9",
-    "datePublished": "2026-11-30",
-    "downloadUrl": "https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.9",
+    "softwareVersion": "0.9.0-alpha.10",
+    "datePublished": "2026-12-04",
+    "downloadUrl": "https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.10",
     "releaseNotes": "https://github.com/reditec/SparkIV/blob/master/CHANGELOG.md",
     "license": "https://www.gnu.org/licenses/gpl-3.0.html",
     "isAccessibleForFree": true,
@@ -244,7 +244,7 @@
     <div class="wrap">
       <img src="assets/img/sparkiv-icon.svg" alt="SparkIV logo" />
       <div class="text">
-        <span class="badge">0.9.0 Alpha 9 · free and open source</span>
+        <span class="badge">0.9.0 Alpha 10 · free and open source</span>
         <h1>SparkIV<span class="h1-sub">File viewer and editor for GTA IV, RDR2 and GTA VI</span></h1>
         <p>Look inside the game files of Rockstar's RAGE games. Browse their archives, view textures, models, cutscenes and audio, and mod Grand Theft Auto IV safely.</p>
         <ul class="games-line" aria-label="Supported games">
@@ -253,11 +253,11 @@
           <li>GTA VI <span>· Xbox Series · PS5 · experimental</span></li>
         </ul>
         <div class="buttons">
-          <a class="btn btn-primary" href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.9" target="_blank" rel="noopener">Download</a>
+          <a class="btn btn-primary" href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.10" target="_blank" rel="noopener">Download</a>
           <a class="btn btn-ghost" href="https://github.com/reditec/SparkIV" target="_blank" rel="noopener">Source on GitHub</a>
           <a class="btn btn-ghost" href="https://discord.gg/ZqNwd5D9bA" target="_blank" rel="noopener">Join the SparkIV community on Discord</a>
         </div>
-        <div class="hint">Windows 10 or later, x64 · updates itself after installing · released November 30, 2026 · <a href="#whats-new">What's new</a></div>
+        <div class="hint">Windows 10 or later, x64 · updates itself after installing · released December 4, 2026 · <a href="#whats-new">What's new</a></div>
       </div>
     </div>
   </header>
@@ -335,7 +335,7 @@
               <tr><td class="f">Textures<span class="ext">.wtd .ztd .ptd .ttpf .dds</span></td><td class="y">&#10003; view, export, replace</td><td class="n">&ndash;</td><td class="y">&#10003; view, export</td></tr>
               <tr><td class="f">Audio<span class="ext">.ivaud .awc</span></td><td class="y">&#10003; play, export</td><td class="y">&#10003; play, export</td><td class="y">&#10003; play, export</td></tr>
               <tr><td class="f">Audio config<span class="ext">.rel</span></td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003; objects and links</td></tr>
-              <tr><td class="f">Shader databases<span class="ext">.sgd5</span></td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003; list, export (DXIL on Xbox, AGC on PS5)</td></tr>
+              <tr><td class="f">Shader databases<span class="ext">.fxdb</span></td><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003; list, export (DXIL on Xbox, AGC on PS5)</td></tr>
               <tr><td class="f">Models in 3D<span class="ext">.wdr .wdd .wft .zdr .zdd .zft .pdr .pdd .pft</span></td><td class="y">&#10003;</td><td class="n">&ndash;</td><td class="y">&#10003; view, export OBJ</td></tr>
               <tr><td class="f">Cutscenes<span class="ext">.cut</span></td><td class="y">&#10003; rendered like the game</td><td class="n">&ndash;</td><td class="n">&ndash;</td></tr>
               <tr><td class="f">Animations<span class="ext">.wad</span></td><td class="y">&#10003;</td><td class="n">&ndash;</td><td class="n">&ndash;</td></tr>
@@ -365,8 +365,16 @@
 
     <section id="whats-new">
       <div class="wrap">
-        <h2>What's new in 0.9.0 Alpha 9</h2>
-        <p class="lead">Released on November 30, 2026. GTA VI support is highly experimental and none of its features are finished, but there is a lot more of it: the PlayStation 5 version, 3D models, a script decompiler and more sound.</p>
+        <h2>What's new in 0.9.0 Alpha 10</h2>
+        <p class="lead">Released on December 4, 2026. GTA VI support is highly experimental and none of its features are finished. This version makes the script decompiler more reliable and its output shorter, plays the game's music better and names many more files.</p>
+        <ul class="plain">
+          <li>GTA VI script decompiler: several wrong outputs fixed (values read before an assignment, nested switches, misplaced brackets), and shorter code with loops, early returns and types instead of gotos and temporaries.</li>
+          <li>GTA VI natives checked in the running game: the clock, wanted level and entity position natives are confirmed, and one more native has its name.</li>
+          <li>GTA VI music plays while it is decoded, loops without a seam, and plays in surround where the game has the channels; whole banks export as WAV with a loop marker.</li>
+          <li>More GTA VI names: about 180 audio banks, 3,460 sound tracks and 112 files (scripts, script layouts, waypoint recordings and animation scenes).</li>
+          <li>An error nothing caught no longer closes SparkIV: it shows in the window and goes to a log file.</li>
+        </ul>
+        <h3 style="margin: 28px 0 8px; font-size: 18px;">Alpha 9</h3>
         <ul class="plain">
           <li>GTA VI on PlayStation 5: choose the folder with <span class="ext">eboot.bin</span> (a decrypted dump). The PS5 and Xbox versions support the same features.</li>
           <li>GTA VI's 3D models open in the model viewer, with their textures, every level of detail, see-through decals and glass, and vehicles with their wheels (a button hides them); export as Wavefront OBJ or SMD.</li>
@@ -376,13 +384,7 @@
           <li>About a million GTA VI file names ship with SparkIV, found by reditec and PB07 and partly based on the GTA6-StringsDatabase by the OpenVI-CE team (with permission).</li>
           <li>Red Dead Redemption 2: the script archives open, and the sounds in audio banks play and export.</li>
         </ul>
-        <h3 style="margin: 28px 0 8px; font-size: 18px;">Alpha 8</h3>
-        <ul class="plain">
-          <li>GTA VI: the shader databases in <span class="ext">shaders.rpf</span> list every shader (stage, shader model, size, hash) and every effect with its techniques and passes; shaders export as <span class="ext">.dxbc</span> files with DXIL, one or all at once.</li>
-          <li>The hex view opens files of hundreds of MB right away.</li>
-          <li>GTA VI: large compressed files, such as the shader pack, unpack completely.</li>
-        </ul>
-        <p>All versions: <a href="https://github.com/reditec/SparkIV/blob/master/CHANGELOG.md" target="_blank" rel="noopener">changelog</a> · <a href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.9" target="_blank" rel="noopener">release on GitHub</a></p>
+        <p>All versions: <a href="https://github.com/reditec/SparkIV/blob/master/CHANGELOG.md" target="_blank" rel="noopener">changelog</a> · <a href="https://github.com/reditec/SparkIV/releases/tag/v0.9.0-alpha.10" target="_blank" rel="noopener">release on GitHub</a></p>
       </div>
     </section>
 
